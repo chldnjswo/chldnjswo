@@ -13,6 +13,9 @@ Android와 Flutter를 중심으로 사용자에게 필요한 흐름을 고민하
 
 ## 01 / Experience
 
+**[LG CNS · 교육 과정 실습 기록](https://github.com/chldnjswo/LG_CNS)**<br>
+Java SE 기초 실습과 Antigravity를 활용한 Vibe Coding 프로젝트
+
 **UMC 11th · Mobile Challenger**<br>
 2026.09 — 
 
