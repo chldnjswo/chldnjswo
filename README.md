@@ -55,8 +55,8 @@
 
 ## Experience
 
-**[LG CNS 교육 실습 모음 ↗](https://github.com/chldnjswo/LG_CNS)**  
-Java SE 기초 예제와 Antigravity로 진행한 프로젝트를 한곳에 정리했습니다.
+**[LG CNS 학습 기록 ↗](https://github.com/chldnjswo/LG_CNS)**  
+교육 과정에서 진행한 실습과 프로젝트를 주제별로 정리합니다.
 
 **UMC 11th** · Mobile Challenger　<sub>2026.09 – 현재</sub>  
 **UMC 10th** · Android Challenger　<sub>2026.03 – 2026.08</sub>
