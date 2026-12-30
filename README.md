@@ -1,13 +1,16 @@
 ![Wonjae Choi · Mobile Developer](https://capsule-render.vercel.app/api?type=rounded&theme=tokyonight&height=175&text=Wonjae%20Choi&fontSize=54&fontAlignY=41&desc=Mobile%20Developer&descSize=21&descAlignY=73)
 
-<p align="center">
-  Android와 Flutter로 앱을 만드는 <b>최원재</b>입니다.<br>
-  연결이 끊겼다가 돌아와도 사용자가 하던 일을 이어갈 수 있도록 앱을 설계합니다.
-</p>
+## 🛠️ Technologies & Tools
 
-<p align="center">
-  <a href="https://github.com/tandpfun/skill-icons"><img src="https://skillicons.dev/icons?i=kotlin,androidstudio,dart,flutter,git,github,figma&theme=dark" height="40" alt="Kotlin, Android Studio, Dart, Flutter, Git, GitHub, Figma"></a>
-</p>
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=101820)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+
+![Android Studio](https://img.shields.io/badge/Android%20Studio-213547?style=for-the-badge&logo=androidstudio&logoColor=3DDC84)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-242424?style=for-the-badge&logo=figma&logoColor=white)
 
 ## Projects
 
@@ -55,8 +58,17 @@
 
 ## Experience
 
+**한성대학교 컴퓨터공학부** · 졸업 예정  
+모바일소프트웨어트랙 · 웹공학트랙
+
 **[LG CNS 학습 기록 ↗](https://github.com/chldnjswo/LG_CNS)**  
 교육 과정에서 진행한 실습과 프로젝트를 주제별로 정리합니다.
+
+**경상국립대학교 GNU-SDGs/ESG 공모전** · 🏆 우수상　<sub>2026.08 – 2026.10</sub>  
+[SeniorON](https://github.com/SeniorON/SeniorON_AOS) · Android 앱 개발
+
+**미래내일 일경험 사업** · 프로젝트형　<sub>2026.06 – 2026.08</sub>  
+[ERSync](https://github.com/Hansung-ERsync/ersync-front-app) · 구급대원용 Flutter 앱 개발
 
 **UMC 11th** · Mobile Challenger　<sub>2026.09 – 현재</sub>  
 **UMC 10th** · Android Challenger　<sub>2026.03 – 2026.08</sub>
