@@ -11,7 +11,7 @@
 
 ## Projects
 
-### [SeniorON](https://github.com/SeniorON/SeniorON_AOS)　<sub>Android · Jetpack Compose</sub>
+### <a href="https://github.com/SeniorON/SeniorON_AOS"><img src="https://avatars.githubusercontent.com/u/296907545?s=96&amp;v=4" width="28" height="28" align="absmiddle" alt="SeniorON"></a>&nbsp; [SeniorON](https://github.com/SeniorON/SeniorON_AOS)　<sub>Android · Jetpack Compose</sub>
 
 부모님과 자녀가 건강 일정과 가족 사진을 공유하는 앱입니다.  
 자녀가 부모님 기기의 연결 상태를 확인하고 공유 코드로 가족을 추가하는 화면을 구현했습니다.
@@ -25,7 +25,7 @@
 
 </details>
 
-### [ERSync](https://github.com/Hansung-ERsync/ersync-front-app)　<sub>Flutter · Riverpod</sub>
+### <a href="https://github.com/Hansung-ERsync/ersync-front-app"><img src="https://avatars.githubusercontent.com/u/301717817?s=96&amp;v=4" width="28" height="28" align="absmiddle" alt="ERSync"></a>&nbsp; [ERSync](https://github.com/Hansung-ERsync/ersync-front-app)　<sub>Flutter · Riverpod</sub>
 
 구급대원이 환자 정보를 입력하고 병원의 수용 가능 여부를 확인하는 앱입니다.  
 이송 상태를 복구하고, 같은 요청을 다시 보내도 중복 처리되지 않도록 재시도 로직을 개선했습니다.
@@ -39,7 +39,7 @@
 
 </details>
 
-### [오늘의 빵](https://github.com/hsu-today-bread/todaybread-front)　<sub>Flutter · Provider</sub>
+### <a href="https://github.com/hsu-today-bread/todaybread-front"><img src="https://avatars.githubusercontent.com/u/264367529?s=96&amp;v=4" width="28" height="28" align="absmiddle" alt="오늘의 빵"></a>&nbsp; [오늘의 빵](https://github.com/hsu-today-bread/todaybread-front)　<sub>Flutter · Provider</sub>
 
 동네 빵집에서 빵을 주문하는 앱입니다.  
 고객이 빵을 담고 주문한 뒤 리뷰를 남기는 과정과 사장님의 상품 등록 기능을 구현했습니다.
